@@ -1,0 +1,7 @@
+streamlit
+pandas
+pdfplumber
+google-generativeai
+python-dotenv
+pydantic
+plotly
